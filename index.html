@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Animal</title>
+</head>
+<body>
+    <h1>Mi animal favorito</h1>
+    <h2>El gato</h2>
+
+    <p>Los gatos son animales curiosos,
+    independientes y muy juguetones.</p>
+
+    <button onclick="mostrarDato()">Dato curioso</button>
+    <p id="dato"></p>
+
+    <script>
+        function mostrarDato() {
+            document.getElementById("dato").innerText =
+                "Los gatos pueden dormir hasta 16 horas al dia.";
+        }
+    </script>
+</body>
+</html>
